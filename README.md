@@ -47,23 +47,22 @@ Downtown Brooklyn, Clinton Hill, Prospect Heights, Gowanus, Cobble Hill
 11201, 11217, 11238
 
 
-Driving Directions To The Professional Gynecological Services:
-from Brooklyn: https://maps.app.goo.gl/f5nPeGzcKgah7iiT6
-from Manhattan: https://maps.app.goo.gl/1CeaWFqfj3zbA5mx6
-from Queens: https://maps.app.goo.gl/ByoqBM9yJvtSxKAH9
-from Sheepshead Bay: https://maps.app.goo.gl/8Z7b4An6nLXRi92C6
-from Staten Island: https://maps.app.goo.gl/S2gBbKeGVJQw6EKn6
-
 
 Social links:
-
 https://www.facebook.com/TheWomensChoice
+
 https://twitter.com/TheWomensChoice
+
 https://www.linkedin.com/company/professional-gynecological-services/
+
 https://www.instagram.com/professionalgynservices/
+
 https://www.youtube.com/channel/UCvgN-dbRYbcoEvzfXxo23MA
+
 https://www.pinterest.com/thewomenschoicenyc/
+
 https://www.yelp.com/biz/professional-gynecological-services-brooklyn-3
+
 https://www.tiktok.com/@professionalgynservices
 
 Find us at: https://www.ratemds.com/doctor-ratings/dr-dmitriy-bronfman-brooklyn-ny-us
